@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://jabralsayadi-web.github.io/smart-foundation-app/sitemap.xml
+
+Sitemap: https://smart-foundation-app.vercel.app/sitemap.xml
